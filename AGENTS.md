@@ -14,17 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__menu-btn` `.nav__menu-close` `.nav__menu`
-  - `section-script:footer`: `data-form` `.footer__status` `data-done` `data-error`
-  - `section-script:play`: `.play__wall` `.play__word` `.play__card` `data-copy`
-  - `section-script:visit`: `data-form` `.visit__status` `data-done` `data-error`
-  - `scene-script:floor-stack`: `.floor__stack` `.floor__item`
-  - `scene-script:league-sort`: `.league__board` `.league__row` `.league__rows`
-  - `scene-script:play-wall`: `.play__wall` `.play__row`
-  - `scene-script:menu-track`: `.menu__viewport` `.menu__track`
-  - `scene-script:footer-mark`: `.footer__mark` `.m-mark__o`
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The two O letters of the wordmark (nav and footer) are .m-mark__o discs coloured in CSS, and the footer scene rolls them in by name; keep both spans if you rename the venue, and update style="--len:12" on the footer mark to the number of characters of the new name.
 - The Insert coin wall is built by section-script:play from a single .play__word: change that one phrase and the script fills the rows to the width; the copies are removed and rebuilt on resize.
 - The floor cards stack because each .floor__item is position sticky in the CSS (in every browser and with reduced motion too); the scene only adds a 26 px step to their top offsets and shrinks and dims each covered card. Keep one card per list item and change the count freely, but the section height follows the card count.
@@ -42,7 +32,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Email the bar button in the footer: now a mailto link to the demo address; owner's target: your enquiries address.
 - Hire the arches, Our house rule, Join on Thursday and Ask about a date buttons: now #hire, #rules, #visit and #visit; owner's target: keep them as anchors, or point them at your own hire or sign-up page.
 - The form in `#visit` (fields `name`, `email`, `date`, `party`, `note`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
-- The form in `#footer` (fields `email`) sends nothing; `section-script:footer` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#footer` (fields `email`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Quarter Moon (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (23, Unsplash: features 4, events 4, about 4, league 1, quote 1, private-hire 1, menu 6, contact 1, footer 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
