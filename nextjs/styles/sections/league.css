@@ -1,0 +1,26 @@
+/* section:league: from the HTML version's <style data-8b-part="section:league"> block */
+@layer template.sections {
+#league { padding: clamp(80px, 12vh, 140px) var(--space-1); }
+#league .league__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: center; max-width: 1240px; margin: 0 auto; }
+#league .league__copy { display: grid; gap: 22px; justify-items: start; }
+#league .league__copy .m-text { max-width: 440px; color: var(--color-6); }
+#league .league__print { width: 200px; margin-top: 10px; padding: 6px; background: var(--color-8); border-radius: 6px; box-shadow: var(--shadow-1); rotate: -7deg; }
+#league .league__print img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; }
+#league .league__board { position: relative; padding: 44px 20px 22px; background: var(--color-2); color: var(--color-1); border-radius: var(--radius-1); }
+#league .league__badge { position: absolute; z-index: 3; top: -20px; right: 28px; padding: 10px 20px; background: var(--color-3); color: var(--color-2); border-radius: var(--radius-2); rotate: -6deg; }
+#league .league__rows { display: grid; gap: 8px; }
+#league .league__row { position: relative; display: grid; grid-template-columns: 34px 88px minmax(0, 1fr) auto; align-items: center; gap: 16px; min-height: 64px; padding: 8px 22px 8px 14px; background: var(--color-8); color: var(--color-2); border-radius: var(--radius-3); transition: background-color .35s; }
+#league .league__row:first-child { background: var(--color-5); }
+#league .league__rank { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--color-2); color: var(--color-1); }
+#league .league__game { color: var(--color-6); }
+#league .league__score { font-variant-numeric: tabular-nums; }
+#league .league__note { margin-top: 16px; color: var(--color-7); }
+@media (max-width: 900px) { #league .league__grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 767.98px) {
+  #league { padding: 80px 12px; }
+  #league .league__board { padding: 40px 12px 18px; }
+  #league .league__row { grid-template-columns: 30px 56px minmax(0, 1fr) auto; gap: 10px; padding: 8px 14px 8px 8px; }
+  #league .league__row .m-text-5 { font-size: 22px; }
+  #league .league__game { font-size: 13px; }
+}
+}

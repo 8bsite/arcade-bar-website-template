@@ -1,0 +1,39 @@
+/* section:nav: from the HTML version's <style data-8b-part="section:nav"> block */
+@layer template.sections {
+#nav { position: sticky; top: 0; z-index: 60; background: var(--color-1); transition: transform .45s cubic-bezier(.3, .7, .2, 1); }
+#nav.is-hidden { transform: translateY(-104%); }
+#nav.is-hidden:focus-within, #nav.is-open { transform: none; }
+#nav .nav__bar { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 76px; padding: 12px var(--space-1); }
+#nav .nav__logo { display: block; font-size: 21px; }
+#nav .nav__links { display: flex; gap: 30px; }
+#nav .nav__end { display: flex; align-items: center; gap: 10px; }
+#nav .nav__menu-btn { display: none; }
+#nav .nav__menu { position: fixed; inset: 0; z-index: 80; display: flex; flex-direction: column; padding: 18px var(--space-1) 32px; background: var(--color-4); overflow-y: auto; }
+#nav .nav__menu[hidden] { display: none; }
+#nav .nav__menu-top { display: flex; justify-content: space-between; align-items: center; min-height: 52px; }
+#nav .nav__menu-links { display: grid; gap: 4px; margin-top: 8vh; }
+#nav .nav__menu-links a { font-size: clamp(44px, 13vw, 72px); line-height: 1.08; text-decoration: none; }
+#nav .nav__menu-foot { margin-top: auto; padding-top: 32px; display: grid; gap: 14px; justify-items: start; }
+@media (max-width: 900px) {
+  #nav .nav__links { display: none; }
+  #nav .nav__menu-btn { display: inline-grid; }
+}
+@media (max-width: 380px) {
+  #nav .nav__bar { gap: 10px; }
+  #nav .nav__logo { font-size: 18px; }
+  #nav .nav__cta { padding: 0 16px; }
+}
+@media (max-width: 389px) {
+  #nav .nav__bar { gap: 8px; }
+  #nav .nav__logo { font-size: clamp(13px, 4.2vw, 18px); }
+  #nav .nav__end { gap: 6px; }
+  #nav .nav__cta { gap: 6px; padding: 0 12px; font-size: 14px; }
+  #nav .nav__menu-btn { width: 44px; height: 44px; }
+}
+/* the header's own compact step starts at 389px; at 390-440 its menu button ran off the right edge */
+@media (min-width: 390px) and (max-width: 440px) {
+  #nav .nav__bar { gap: 10px; }
+  #nav .nav__logo { font-size: 18px; }
+  #nav .nav__cta { padding: 0 16px; }
+}
+}

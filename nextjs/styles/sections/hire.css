@@ -1,0 +1,16 @@
+/* section:hire: from the HTML version's <style data-8b-part="section:hire"> block */
+@layer template.sections {
+#hire { padding: clamp(80px, 12vh, 140px) var(--space-1); overflow-x: clip; }
+#hire .hire__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 80px); align-items: center; max-width: 1240px; margin: 0 auto; }
+#hire .hire__copy { display: grid; gap: 24px; justify-items: start; }
+#hire .hire__copy > .m-text { max-width: 480px; color: var(--color-6); }
+#hire .hire__options { display: grid; width: 100%; border-top: 1px solid color-mix(in srgb, var(--color-2) 20%, transparent); }
+#hire .hire__options li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 20px; padding: 16px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-2) 20%, transparent); }
+#hire .hire__options .m-text-2 { color: var(--color-6); }
+#hire .hire__photo { aspect-ratio: 5 / 4; }
+@media (max-width: 900px) { #hire .hire__grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 767.98px) {
+  #hire { padding: 72px 12px; }
+  #hire .hire__photo { aspect-ratio: 1 / 1; }
+}
+}

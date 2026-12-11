@@ -1,0 +1,15 @@
+/* scene:league-sort: from the HTML version's <style data-8b-part="scene:league-sort"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #league .league__board .league__row:first-child { z-index: 2; box-shadow: var(--shadow-1); }
+  [data-8b-live] #league .league__board .league__row:first-child:not(.is-top) { background: var(--color-8); }
+}
+}
+@layer template.scenes {
+[data-8b-live] #league .league__board { view-timeline: --league-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #league .league__rows > li { animation-name: league-li-league-row-translate-2; animation-timeline: --league-t1; animation-range: cover calc(50% - 10% * var(--i) - 6vh + 3.6vh * var(--i)) cover calc(60% - 10% * var(--i) - 9.6vh + 3.6vh * var(--i)); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #league .league__rows > li:first-of-type { animation-range: cover 12vh cover calc(50% - 6vh); }
+[data-8b-live] #league .league__rows > li:first-of-type { animation-name: league-li-league-row-translate; }
+@keyframes league-li-league-row-translate { 0% { translate: 0px calc(5 * var(--league-step)); } 10% { translate: var(--league-side) calc(4.5 * var(--league-step)); } 90% { translate: var(--league-side) calc(0.5 * var(--league-step)); } 100% { translate: 0px 0px; } }
+@keyframes league-li-league-row-translate-2 { 0% { translate: 0px calc(-1 * var(--league-step)); } 100% { translate: 0px 0px; } }
+}

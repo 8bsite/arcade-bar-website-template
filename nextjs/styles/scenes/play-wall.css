@@ -1,0 +1,7 @@
+/* scene:play-wall: from the HTML version's <style data-8b-part="scene:play-wall"> block */
+@layer template.scenes {
+[data-8b-live] #play { timeline-scope: --play-t1; }
+[data-8b-live] #play .play__wall { view-timeline: --play-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #play .play__row { animation-name: play-row-slide; animation-timeline: --play-t1; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes play-row-slide { 0% { translate: calc(-1 * var(--play-side) * var(--play-drift)) 0px; } 40% { translate: 0px 0px; } 60% { translate: 0px 0px; } 100% { translate: calc(var(--play-side) * var(--play-drift)) 0px; } }
+}

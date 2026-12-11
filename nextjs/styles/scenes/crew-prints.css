@@ -1,0 +1,24 @@
+/* scene:crew-prints: from the HTML version's <style data-8b-part="scene:crew-prints"> block */
+@layer template.scenes {
+[data-8b-live] #crew { view-timeline: --crew-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #crew .m-frame__img, [data-8b-live] #crew .crew__prints > figure { animation-timeline: --crew-t1; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #crew .m-frame__img { animation-name: crew-img-m-frame-img-scale, crew-img-m-frame-img-translate; animation-range: cover 28vh cover calc(100% - 88vh); }
+[data-8b-live] #crew .crew__prints > figure { animation-range: cover calc(25% - 1vh) cover calc(95% - 82.2vh); }
+[data-8b-live] #crew .crew__prints > figure:nth-of-type(2) { animation-name: crew-figure-crew-print-translate-2, crew-figure-crew-print-rotate; }
+@keyframes crew-img-m-frame-img-scale { 0% { scale: 1.24; } 100% { scale: 1; } }
+@keyframes crew-img-m-frame-img-translate { 0% { translate: 0px -3%; } 100% { translate: 0px 0px; } }
+@keyframes crew-figure-crew-print-translate-d { 0% { translate: 84px 34px; } 100% { translate: 0px 0px; } }
+@keyframes crew-figure-crew-print-translate-m { 0% { translate: 70px 34px; } 100% { translate: 0px 0px; } }
+@keyframes crew-figure-crew-print-rotate { 0% { rotate: var(--crew-figure-crew-print-rotate-from, 2deg); } 100% { rotate: var(--crew-figure-crew-print-rotate-to, -8deg); } }
+@keyframes crew-figure-crew-print-translate-2 { 0% { translate: 0px 16px; } 100% { translate: 0px -18px; } }
+@keyframes crew-figure-crew-print-translate-3-d { 0% { translate: -84px 38px; } 100% { translate: 0px 4px; } }
+@keyframes crew-figure-crew-print-translate-3-m { 0% { translate: -70px 38px; } 100% { translate: 0px 4px; } }
+@media (min-width: 768px) {
+  [data-8b-live] #crew .crew__prints > figure:nth-of-type(1) { animation-name: crew-figure-crew-print-translate-d, crew-figure-crew-print-rotate; }
+  [data-8b-live] #crew .crew__prints > figure:nth-of-type(3) { animation-name: crew-figure-crew-print-translate-3-d, crew-figure-crew-print-rotate; }
+}
+@media (max-width: 767px) {
+  [data-8b-live] #crew .crew__prints > figure:nth-of-type(1) { animation-name: crew-figure-crew-print-translate-m, crew-figure-crew-print-rotate; }
+  [data-8b-live] #crew .crew__prints > figure:nth-of-type(3) { animation-name: crew-figure-crew-print-translate-3-m, crew-figure-crew-print-rotate; }
+}
+}

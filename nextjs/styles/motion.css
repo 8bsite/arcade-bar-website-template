@@ -1,0 +1,11 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] [data-8b-motion~="tabdrop"] { animation-name: motion-tabdrop-translate, motion-tabdrop-clippath; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out), cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="tabdrop"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="rowslide"] { animation-name: motion-rowslide; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="rowslide"].is-in { animation-play-state: running; }
+@keyframes motion-rowslide { 0% { translate: calc(var(--motion-side, -1) * min(90px, 8vw)) 0px; opacity: 0; } 100% { translate: 0px 0px; opacity: 1; } }
+@keyframes motion-tabdrop-translate { 0% { translate: 0px -70%; } 100% { translate: 0px 0px; } }
+@keyframes motion-tabdrop-clippath { 0% { clip-path: inset(0% 0% 100%); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
+}

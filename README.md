@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my venue: name, address, machines, weekly events and league rules, prices, private hire options, menu, hours, owners' names, how people book>. Replace the venue name everywhere, keep the board rows in rank order and set the footer wordmark's --len to the new name's length. Motion is CSS scroll-driven animation plus the inline kit: keep the gate script, the data-8b-motion attributes and the classes AGENTS.md lists; add no animation library. Never invent prices, hours, scores, reviews or contacts; ask me.
 ```
 
-Give Claude Code, Cursor or Codex the facts only the venue has: hours, machine counts, league rules, coin and hire prices, menu, address and the owners' names. The demo invents all of them, along with the board's scores and the three reviews. The agent should replace the venue name everywhere, set the footer wordmark's --len to the new name's length and point the Book buttons at your booking page. A one-file page suits [vibe coding in Claude Code](https://8b.com/templates/for-claude-code/).
+Give Claude Code, Cursor or Codex the facts only the venue has: hours, machine counts, league rules, coin and hire prices, menu, address and the owners' names. The demo invents all of them, along with the board's scores and the three reviews. The agent should replace the venue name everywhere, set the footer wordmark's --len to the new name's length and point the Book buttons at your booking page. A one-file page suits vibe coding in Claude Code, as with other [templates for Claude Code](https://8b.com/templates/for-claude-code/).
 
 No agent? Click **[Use this template](https://github.com/new?template_name=arcade-bar-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -62,10 +62,10 @@ No agent? Click **[Use this template](https://github.com/new?template_name=arcad
 ## Questions
 
 **Does it work as an arcade game website template for a venue without a bar?**  
-Yes, after a text pass. Bowling, escape rooms, mini golf and pinball halls reuse the events, league board, ways to play, hire and booking sections of its [single-scroll layout](https://8b.com/templates/one-page/). With no bar, delete the drinks menu section, its menu-track style and script blocks and the three Menu links, in the header, the phone overlay and the footer.
+Yes, after a text pass. Bowling, escape rooms, mini golf and pinball halls reuse the events, league board, ways to play, hire and booking sections of its single-scroll layout, which works as a [one page event website](https://8b.com/templates/one-page/). With no bar, delete the drinks menu section, its menu-track style and script blocks and the three Menu links, in the header, the phone overlay and the footer.
 
 **Does the booking form send bookings?**  
-No. As shipped, the booth form and the newsletter form check their fields, show a thank-you or error line and send nothing. Connect them to Formspree or Netlify Forms, or point the Book a booth buttons at your own booking page or ticketing link.
+No. As shipped, the booth form and the newsletter form check their fields, show a thank-you or error line and send nothing. Connect them to Formspree or Netlify Forms, or point the Book a booth buttons at your own booking page or ticketing link. The same repository ships a [Tailwind website template](https://8b.com/templates/tailwind/) edition for Next.js in its nextjs folder, with Tailwind CSS v4 ready to use.
 
 **Does this version need GSAP, Lenis or any other library?**  
 No. The scroll scenes are CSS scroll-driven animations with a short inline script; visitors see the same page from about a third of the code, 25 KB gzipped against 74 KB. In Firefox today and with reduced motion it shows the finished layout: the cards still stack, the board stands in rank order, the menu scrolls sideways by hand.
@@ -78,6 +78,15 @@ This is the light build: the same look and scroll behaviour, with no animation l
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, social, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/arcade-bar-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

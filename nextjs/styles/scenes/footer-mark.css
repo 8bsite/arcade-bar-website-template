@@ -1,0 +1,6 @@
+/* scene:footer-mark: from the HTML version's <style data-8b-part="scene:footer-mark"> block */
+@layer template.scenes {
+[data-8b-live] #footer .m-mark { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .m-mark__o { animation-name: footer-disc-roll; animation-timeline: --footer-t1; animation-range: cover calc(var(--footer-i) * 14.4vh) cover 72vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes footer-disc-roll { 0% { translate: var(--footer-travel) 0px; rotate: var(--footer-turn); } 100% { translate: 0px 0px; rotate: 0deg; } }
+}

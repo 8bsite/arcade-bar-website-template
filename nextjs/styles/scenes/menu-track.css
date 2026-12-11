@@ -1,0 +1,13 @@
+/* scene:menu-track: from the HTML version's <style data-8b-part="scene:menu-track"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #menu { padding: 0; }
+  [data-8b-live] #menu .menu__stage { position: sticky; top: 0; height: 100svh; align-content: center; overflow: clip; }
+  [data-8b-live] #menu .menu__viewport { overflow: visible; padding-bottom: 0; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #menu { height: calc(100svh + var(--menu-travel)); view-timeline: --menu-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #menu .menu__track { animation-name: menu-track-slide; animation-timeline: --menu-t1; animation-range: cover 100vh cover calc(100vh + var(--menu-travel)); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes menu-track-slide { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--menu-travel)) 0px; } }
+}

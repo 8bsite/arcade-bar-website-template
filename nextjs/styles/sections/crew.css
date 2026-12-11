@@ -1,0 +1,28 @@
+/* section:crew: from the HTML version's <style data-8b-part="section:crew"> block */
+@layer template.sections {
+#crew { padding: clamp(80px, 12vh, 140px) var(--space-1); }
+#crew .crew__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+#crew .crew__portrait { min-height: 660px; }
+#crew .crew__img { object-position: 50% 30%; }
+#crew .crew__tab { top: 6px; bottom: auto; padding: 14px 28px 16px 20px; border-radius: 0 0 16px 0; }
+#crew .crew__tab::before { left: 0; top: calc(100% - .5px); bottom: auto; background: radial-gradient(circle at 100% 100%, transparent 15.5px, var(--m-frame-color) 16px); }
+#crew .crew__tab::after { top: 0; bottom: auto; background: radial-gradient(circle at 100% 100%, transparent 15.5px, var(--m-frame-color) 16px); }
+#crew .crew__panel { display: flex; flex-direction: column; gap: 26px; padding: clamp(28px, 4vw, 56px); background: var(--color-4); border-radius: var(--radius-1); }
+#crew .crew__story { display: grid; gap: 14px; max-width: 500px; }
+#crew .crew__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+#crew .crew__foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px; margin-top: auto; padding-top: 20px; }
+#crew .crew__links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 10px; }
+#crew .crew__prints { display: flex; padding: 24px 12px 6px 52px; }
+#crew .crew__print { width: 124px; flex: none; margin-left: -40px; padding: 6px; background: var(--color-8); border-radius: 6px; box-shadow: var(--shadow-1); rotate: -8deg; }
+#crew .crew__print:nth-child(even) { rotate: 4deg; translate: 0 -18px; }
+#crew .crew__print:nth-child(3n) { rotate: 11deg; translate: 0 4px; }
+#crew .crew__print img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; }
+@media (max-width: 900px) {
+  #crew .crew__grid { grid-template-columns: minmax(0, 1fr); }
+  #crew .crew__portrait { min-height: 0; aspect-ratio: 4 / 5; }
+}
+@media (max-width: 767.98px) {
+  #crew { padding: 72px 12px; }
+  #crew .crew__print { width: 104px; margin-left: -34px; }
+}
+}

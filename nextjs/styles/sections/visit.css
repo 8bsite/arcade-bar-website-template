@@ -1,0 +1,23 @@
+/* section:visit: from the HTML version's <style data-8b-part="section:visit"> block */
+@layer template.sections {
+#visit { padding: clamp(60px, 10vh, 120px) var(--space-1) clamp(80px, 12vh, 140px); }
+#visit .visit__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px; }
+#visit .visit__info { display: grid; align-content: start; gap: 22px; padding: clamp(28px, 4vw, 52px); background: var(--color-4); border-radius: var(--radius-1); }
+#visit .visit__hours div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-2) 28%, transparent); }
+#visit .visit__contact { display: flex; flex-wrap: wrap; gap: 10px 26px; }
+#visit .visit__photo { min-height: 440px; }
+#visit .visit__form { grid-column: 1 / -1; display: grid; gap: 22px; padding: clamp(24px, 4vw, 48px); background: var(--color-8); border-radius: var(--radius-1); }
+#visit .visit__fields { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+#visit .visit__note { grid-column: 1 / -1; }
+#visit .visit__submit { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+#visit .visit__status { color: var(--color-6); }
+@media (max-width: 900px) {
+  #visit .visit__grid { grid-template-columns: minmax(0, 1fr); }
+  #visit .visit__fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767.98px) {
+  #visit { padding: 56px 12px 80px; }
+  #visit .visit__photo { min-height: 0; aspect-ratio: 4 / 5; }
+  #visit .visit__fields { grid-template-columns: minmax(0, 1fr); }
+}
+}

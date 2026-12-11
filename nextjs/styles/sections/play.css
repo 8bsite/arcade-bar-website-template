@@ -1,0 +1,22 @@
+/* section:play: from the HTML version's <style data-8b-part="section:play"> block */
+@layer template.sections {
+#play { padding: clamp(60px, 10vh, 120px) var(--space-1); }
+#play .play__wall { display: grid; gap: clamp(6px, 1vw, 14px); padding: clamp(22px, 3vw, 40px) 0 clamp(28px, 4vw, 52px); background: var(--color-3); border-radius: var(--radius-1); overflow: clip; }
+#play .play__row { display: flex; justify-content: center; gap: .32em; white-space: nowrap; font-size: clamp(54px, 9.4vw, 150px); }
+#play .play__word { flex: none; font-size: 1em; line-height: .95; }
+#play .play__card { position: relative; display: grid; justify-items: center; gap: 34px; width: min(calc(100% - 40px), 940px); margin: clamp(12px, 2vw, 26px) auto; padding: 96px clamp(20px, 4vw, 52px) clamp(28px, 4vw, 46px); background: var(--color-2); color: var(--color-1); border: 6px solid var(--color-1); border-radius: var(--radius-1); }
+#play .play__card :focus-visible { outline-color: var(--color-5); }
+#play .play__tab { position: absolute; top: 0; left: 0; right: 0; width: max-content; max-width: calc(100% - 80px); margin-inline: auto; padding: 8px 32px 16px; background: var(--color-1); color: var(--color-2); border-radius: 0 0 18px 18px; font-size: clamp(30px, 3.4vw, 46px); text-align: center; }
+#play .play__tab::before, #play .play__tab::after { content: ""; position: absolute; top: 0; width: 18px; height: 18px; }
+#play .play__tab::before { right: calc(100% - .5px); background: radial-gradient(circle at 0 100%, transparent 17.5px, var(--color-1) 18px); }
+#play .play__tab::after { left: calc(100% - .5px); background: radial-gradient(circle at 100% 100%, transparent 17.5px, var(--color-1) 18px); }
+#play .play__options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; width: 100%; }
+#play .play__option { display: grid; align-content: start; gap: 8px; padding-top: 20px; border-top: 1px solid color-mix(in srgb, var(--color-1) 24%, transparent); }
+#play .play__price { color: var(--color-5); font-size: 16px; }
+#play .play__option .m-text { color: var(--color-7); }
+@media (max-width: 767.98px) {
+  #play { padding: 56px 12px; }
+  #play .play__card { width: calc(100% - 20px); padding-top: 104px; }
+  #play .play__options { grid-template-columns: minmax(0, 1fr); }
+}
+}

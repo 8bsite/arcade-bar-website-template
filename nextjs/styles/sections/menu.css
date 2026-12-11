@@ -1,0 +1,18 @@
+/* section:menu: from the HTML version's <style data-8b-part="section:menu"> block */
+@layer template.sections {
+#menu { padding: clamp(60px, 10vh, 120px) 0; }
+#menu .menu__stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; }
+#menu .menu__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); align-items: end; gap: 20px 48px; max-width: 1280px; padding: 0 var(--space-1); }
+#menu .menu__head .m-text { color: var(--color-6); }
+#menu .menu__viewport { overflow-x: auto; padding-bottom: 14px; scrollbar-width: thin; }
+#menu .menu__track { display: flex; gap: 20px; width: max-content; padding: 0 var(--space-1); }
+#menu .menu__item { flex: none; width: clamp(250px, 27vw, 360px); }
+#menu .menu__card { aspect-ratio: 3 / 4; }
+#menu .menu__tab { display: grid; gap: 6px; max-width: calc(100% - 36px); }
+#menu .menu__tab .m-text-2 { color: var(--color-7); }
+@media (max-width: 767.98px) {
+  #menu .menu__head { grid-template-columns: minmax(0, 1fr); padding: 0 12px; }
+  #menu .menu__track { padding: 0 12px; gap: 14px; }
+  #menu .menu__item { width: 76vw; }
+}
+}

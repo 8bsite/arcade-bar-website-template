@@ -1,0 +1,15 @@
+/* section:rules: from the HTML version's <style data-8b-part="section:rules"> block */
+@layer template.sections {
+#rules { padding: clamp(40px, 6vh, 80px) var(--space-1); overflow-x: clip; }
+#rules .rules__stage { display: grid; }
+#rules .rules__frame, #rules .rules__quote { grid-area: 1 / 1; }
+#rules .rules__frame { min-height: min(88svh, 780px); }
+#rules .rules__img { position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); filter: grayscale(1) contrast(1.06) brightness(.8); }
+#rules .rules__frame::before { content: ""; position: absolute; inset: 6px; z-index: 0; border-radius: var(--radius-3); background: linear-gradient(to top, color-mix(in srgb, var(--color-2) 94%, transparent) 18%, color-mix(in srgb, var(--color-2) 72%, transparent) 50%, color-mix(in srgb, var(--color-2) 20%, transparent) 82%); }
+#rules .rules__quote { position: relative; z-index: 1; align-self: end; display: grid; gap: 18px; max-width: 1040px; margin: 0 auto; color: var(--color-1); padding: 0 clamp(20px, 6vw, 96px) clamp(40px, 6vw, 76px); text-align: center; }
+#rules .rules__quote footer { color: var(--color-1); }
+@media (max-width: 767.98px) {
+  #rules { padding: 32px 12px; }
+  #rules .rules__frame { min-height: 600px; }
+}
+}

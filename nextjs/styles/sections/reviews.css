@@ -1,0 +1,10 @@
+/* section:reviews: from the HTML version's <style data-8b-part="section:reviews"> block */
+@layer template.sections {
+#reviews { padding: clamp(80px, 14vh, 160px) var(--space-1); overflow-x: clip; }
+#reviews .reviews__title { max-width: 1040px; margin: 0 auto clamp(40px, 7vh, 72px); }
+#reviews .reviews__list { display: grid; gap: clamp(48px, 9vh, 104px); max-width: 1040px; margin: 0 auto; }
+#reviews .reviews__item blockquote { display: grid; gap: 18px; margin: 0; }
+#reviews .reviews__item:nth-child(even) blockquote { padding-left: clamp(0px, 12vw, 180px); }
+#reviews .reviews__author { color: var(--color-6); }
+@media (max-width: 767.98px) { #reviews { padding: 80px 16px; } }
+}

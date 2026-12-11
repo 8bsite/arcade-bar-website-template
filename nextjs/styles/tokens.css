@@ -1,0 +1,21 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #fefaed;
+  --color-2: #211e1c;
+  --color-3: #f5a8c6;
+  --color-4: #a9c1ff;
+  --color-5: #f5e63d;
+  --color-6: #5a544f;
+  --color-7: #d3ccc0;
+  --color-8: #ffffff;
+  --font-1: "Roboto Serif", "Roboto Serif Fallback", Georgia, serif;
+  --font-2: "Savate", "Savate Fallback", Arial, sans-serif;
+  --font-3: "Climate Crisis", "Climate Crisis Fallback", "Arial Black", Arial, sans-serif;
+  --radius-1: 20px;
+  --radius-2: 999px;
+  --radius-3: 14px;
+  --shadow-1: 0 18px 40px -12px color-mix(in srgb, var(--color-2) 45%, transparent);
+  --space-1: 20px;
+}
+}

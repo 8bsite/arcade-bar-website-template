@@ -1,0 +1,39 @@
+/* section:floor: from the HTML version's <style data-8b-part="section:floor"> block */
+@layer template.sections {
+#floor { padding: clamp(96px, 14vh, 160px) var(--space-1) 0; }
+#floor .floor__panel { position: relative; padding: clamp(64px, 9vw, 120px) clamp(16px, 4vw, 56px) 0; background: var(--color-2); color: var(--color-1); border-radius: var(--radius-1); overflow: clip; }
+#floor :focus-visible { outline-color: var(--color-5); }
+#floor .floor__head { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); align-items: end; gap: 20px 48px; max-width: 1120px; margin: 0 auto clamp(48px, 7vw, 88px); }
+#floor .floor__intro { color: var(--color-7); }
+#floor .floor__backdrop { position: sticky; top: 0; height: 100svh; margin-bottom: -100svh; pointer-events: none; }
+#floor .floor__band { position: absolute; left: -25%; right: -25%; height: 11svh; }
+#floor .floor__band:nth-child(1) { top: 19%; background: var(--color-3); }
+#floor .floor__band:nth-child(2) { top: 46%; background: var(--color-5); }
+#floor .floor__band:nth-child(3) { top: 73%; background: var(--color-4); }
+#floor .floor__stack { position: relative; display: grid; gap: 52svh; padding-bottom: 42svh; }
+#floor .floor__item { position: sticky; top: 13svh; }
+#floor .floor__card { width: min(100%, 840px); max-height: 72svh; margin: 0 auto; aspect-ratio: 16 / 10; }
+#floor .floor__card .m-frame__tab--bottom { max-width: min(calc(100% - 96px), 460px); }
+@media (max-width: 767.98px) {
+  #floor { padding: 80px 12px 0; }
+  #floor .floor__panel { padding: 56px 12px 0; }
+  #floor .floor__head { grid-template-columns: minmax(0, 1fr); }
+  #floor .floor__item { top: 12svh; }
+  #floor .floor__stack { gap: 44svh; }
+  #floor .floor__card { aspect-ratio: 4 / 5; max-height: 70svh; }
+  #floor .floor__band { height: 8svh; }
+}
+#floor { padding-top: 0; }
+#floor .floor__panel { padding-top: clamp(48px, 6vw, 88px); }
+#floor .floor__cta { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; }
+@media (max-width: 767.98px) {
+  #floor .floor__panel { padding-top: 40px; }
+  #floor .floor__cta { grid-column: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #floor .floor__head > * { animation: floor-rise .9s cubic-bezier(.2, .7, .2, 1) backwards; }
+  #floor .floor__head > :nth-child(2) { animation-delay: .1s; }
+  #floor .floor__head > :nth-child(3) { animation-delay: .2s; }
+}
+@keyframes floor-rise { from { transform: translateY(26px); opacity: 0; } }
+}
