@@ -10,7 +10,7 @@ Arcade bar website template: one free HTML file for a bar or game venue that run
 
 <p align="center"><a href="https://8bsite.github.io/arcade-bar-website-template/"><img src="previews/scroll.gif" alt="Arcade bar website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -68,7 +68,7 @@ Yes, after a text pass. Bowling, escape rooms, mini golf and pinball halls reuse
 No. As shipped, the booth form and the newsletter form check their fields, show a thank-you or error line and send nothing. Connect them to Formspree or Netlify Forms, or point the Book a booth buttons at your own booking page or ticketing link. The same repository ships a [Tailwind website template](https://8b.com/templates/tailwind/) edition for Next.js in its nextjs folder, with Tailwind CSS v4 ready to use.
 
 **Does this version need GSAP, Lenis or any other library?**  
-No. The scroll scenes are CSS scroll-driven animations with a short inline script; visitors see the same page from about a third of the code, 25 KB gzipped against 74 KB. In Firefox today and with reduced motion it shows the finished layout: the cards still stack, the board stands in rank order, the menu scrolls sideways by hand.
+No. The scroll scenes are CSS scroll-driven animations with a short inline script; visitors see the same page from about a third of the code, 25 KB gzipped against 74 KB. In older browsers and with reduced motion it shows the finished layout: the cards still stack, the board stands in rank order, the menu scrolls sideways by hand.
 
 ## Is it the right base?
 
@@ -90,9 +90,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 101 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 101 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 93 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, SplitText, Lenis 1.3.27 from jsDelivr, 93 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 

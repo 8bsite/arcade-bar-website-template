@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The two O letters of the wordmark (nav and footer) are .m-mark__o discs coloured in CSS, and the footer scene rolls them in by name; keep both spans if you rename the venue, and update style="--len:12" on the footer mark to the number of characters of the new name.
 - The Insert coin wall is built by section-script:play from a single .play__word: change that one phrase and the script fills the rows to the width; the copies are removed and rebuilt on resize.
 - The floor cards stack because each .floor__item is position sticky in the CSS (in every browser and with reduced motion too); the scene only adds a 26 px step to their top offsets and shrinks and dims each covered card. Keep one card per list item and change the count freely, but the section height follows the card count.
@@ -54,9 +54,9 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the menu button cannot open the overlay, and below 900 px the header links are hidden, so phone visitors get no navigation beyond the Book a booth button. The Insert coin wall shows a single phrase until the script builds the rows.
-- Without scroll-driven animation support (Firefox today) and with reduced motion, the smooth wheel, the tab drops, the row slides and every scroll scene are off and each section shows its finished layout: the floor cards still stack (CSS sticky) without shrinking, the board stands in rank order and the menu is a native sideways scroller. The header still hides on scroll down and the hovers still animate; the first panel's rise-in still plays in Firefox and stops with reduced motion.
+- Without scroll-driven animation support (older browsers) and with reduced motion, the smooth wheel, the tab drops, the row slides and every scroll scene are off and each section shows its finished layout: the floor cards still stack (CSS sticky) without shrinking, the board stands in rank order and the menu is a native sideways scroller. The header still hides on scroll down and the hovers still animate; the first panel's rise-in still plays in older browsers and stops with reduced motion.
 - The floor section holds roughly five screens of scrolling for four photos, and the menu section holds the screen while its row slides; both feel long on short phone screens.
 - The booking and newsletter forms are placeholders: they only validate and show a message, nothing is sent. Without JavaScript a submit reloads the page with the entries in the address bar.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Quarter Moon left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Quarter Moon left only in class names.
